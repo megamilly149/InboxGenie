@@ -39,7 +39,7 @@ export default function CategorizationDashboardPage() {
     void load();
   }, [getToken]);
 
-  const handleDownload = async (format: "jsonl" | "json") => {
+  const handleDownload = async (format: "jsonl" | "json" | "csv") => {
     try {
       setDownloading(true);
       const token = await getToken();
@@ -47,7 +47,7 @@ export default function CategorizationDashboardPage() {
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = `categorization-export.${format === "jsonl" ? "jsonl" : "json"}`;
+      a.download = `categorization-export.${format === "jsonl" ? "jsonl" : format}`;
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
