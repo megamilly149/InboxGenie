@@ -1,0 +1,472 @@
+{
+    "personas": [
+        {
+            "persona_id": 1,
+            "name": "Sarah Johnson",
+            "age": 28,
+            "occupation": "Software Engineer",
+            "location": "Seattle, WA",
+            "email_address": "sarah.johnson.dev@gmail.com",
+            "interests": [
+                "coding",
+                "hiking",
+                "coffee",
+                "sci-fi movies"
+            ],
+            "emails": [
+                {
+                    "sender_email": "alex.chen@techsolutions.com",
+                    "receiver_email": "sarah.johnson.dev@gmail.com",
+                    "subject": "Quick Sync on Project Apollo",
+                    "message": "Hey Sarah,\n\nCan we sync up for 15 minutes today to discuss the latest API integration? Let me know what time works for you.\n\nThanks,\nAlex",
+                    "category": "primary"
+                },
+                {
+                    "sender_email": "noreply@github.com",
+                    "receiver_email": "sarah.johnson.dev@gmail.com",
+                    "subject": "[GitHub] Your pull request was approved and merged",
+                    "message": "Your pull request #312 'Fix authentication bug' in the repository 'TechSolutions/WebApp' was approved by @jessica.miller and merged into the main branch.",
+                    "category": "updates"
+                },
+                {
+                    "sender_email": "deals@techgadgetstore.com",
+                    "receiver_email": "sarah.johnson.dev@gmail.com",
+                    "subject": "Flash Sale! Up to 40% off on Mechanical Keyboards",
+                    "message": "Don't miss out, Sarah! For the next 48 hours, get incredible deals on top-brand mechanical keyboards, monitors, and more. Upgrade your setup today!",
+                    "category": "promotions"
+                },
+                {
+                    "sender_email": "mark.davis@gmail.com",
+                    "receiver_email": "sarah.johnson.dev@gmail.com",
+                    "subject": "Hiking this weekend?",
+                    "message": "Hey Sarah, you up for a hike at Mount Rainier this Saturday? The weather looks great. Let me know!\n\n-Mark",
+                    "category": "primary"
+                },
+                {
+                    "sender_email": "notifications@linkedin.com",
+                    "receiver_email": "sarah.johnson.dev@gmail.com",
+                    "subject": "You appeared in 3 searches this week",
+                    "message": "Hi Sarah, see who's searching for professionals like you. Your profile is getting noticed!",
+                    "category": "social"
+                },
+                {
+                    "sender_email": "shipping-updates@amazon.com",
+                    "receiver_email": "sarah.johnson.dev@gmail.com",
+                    "subject": "Your Amazon.com order of 'Coffee Beans' has shipped!",
+                    "message": "Hello Sarah Johnson, we're happy to let you know that your order has shipped. Estimated delivery: Tomorrow, Oct 27.",
+                    "category": "updates"
+                },
+                {
+                    "sender_email": "j.miller@techsolutions.com",
+                    "receiver_email": "sarah.johnson.dev@gmail.com",
+                    "subject": "Re: Code Review for ticket #T567",
+                    "message": "Looks good, Sarah. I left a few minor comments on the PR. Once those are addressed, it's good to merge. Great work!",
+                    "category": "primary"
+                },
+                {
+                    "sender_email": "newsletter@coffeecult.com",
+                    "receiver_email": "sarah.johnson.dev@gmail.com",
+                    "subject": "The Secret to the Perfect Pour-Over",
+                    "message": "Hi coffee lover, this week we dive deep into the art of the pour-over. Plus, get 15% off our new single-origin beans from Ethiopia with code POUR15.",
+                    "category": "promotions"
+                },
+                {
+                    "sender_email": "mom.johnson@yahoo.com",
+                    "receiver_email": "sarah.johnson.dev@gmail.com",
+                    "subject": "Dinner next week?",
+                    "message": "Hi honey, your father and I would love to have you over for dinner next Friday. Are you free? Love, Mom",
+                    "category": "primary"
+                },
+                {
+                    "sender_email": "digest@stackoverflow.com",
+                    "receiver_email": "sarah.johnson.dev@gmail.com",
+                    "subject": "Your Stack Overflow Weekly Digest",
+                    "message": "Top questions this week in [python], [javascript], and [docker]. Plus, see new job opportunities from top tech companies.",
+                    "category": "forums"
+                },
+                {
+                    "sender_email": "hr@innovatecorp.com",
+                    "receiver_email": "sarah.johnson.dev@gmail.com",
+                    "subject": "Invitation to Interview at InnovateCorp",
+                    "message": "Dear Sarah Johnson,\n\nThank you for your interest in the Senior Software Engineer position. We were impressed with your background and would like to invite you for a virtual interview.",
+                    "category": "primary"
+                },
+                {
+                    "sender_email": "noreply@reddit.com",
+                    "receiver_email": "sarah.johnson.dev@gmail.com",
+                    "subject": "u/QuantumLeaper mentioned you in r/scifi",
+                    "message": "u/QuantumLeaper replied to your comment in the thread 'Best sci-fi movie of the last decade?': 'I totally agree, the world-building was incredible!'",
+                    "category": "forums"
+                },
+                {
+                    "sender_email": "support@your-bank.com",
+                    "receiver_email": "sarah.johnson.dev@gmail.com",
+                    "subject": "Your monthly e-statement is now available",
+                    "message": "Dear Sarah, your statement for your checking account is ready to view. Please log in to your secure online portal.",
+                    "category": "updates"
+                },
+                {
+                    "sender_email": "info@outdoorgear.com",
+                    "receiver_email": "sarah.johnson.dev@gmail.com",
+                    "subject": "Gear Up for Fall Hiking!",
+                    "message": "Brave the crisp autumn air with our new line of insulated jackets and waterproof hiking boots. Shop now and get a free water bottle with any purchase over $100.",
+                    "category": "promotions"
+                },
+                {
+                    "sender_email": "no-reply@facebook.com",
+                    "receiver_email": "sarah.johnson.dev@gmail.com",
+                    "subject": "Mark Davis invited you to 'Annual Friends BBQ'",
+                    "message": "Mark Davis has invited you to an event. Date: This Sunday. Location: Golden Gardens Park.",
+                    "category": "social"
+                },
+                {
+                    "sender_email": "learn@codeacademy.com",
+                    "receiver_email": "sarah.johnson.dev@gmail.com",
+                    "subject": "New Course Alert: Advanced Machine Learning",
+                    "message": "Take your skills to the next level, Sarah. Our new Advanced Machine Learning path is now live. Get 50% off for the first week!",
+                    "category": "promotions"
+                },
+                {
+                    "sender_email": "security@verifymyacc0unt.net",
+                    "receiver_email": "sarah.johnson.dev@gmail.com",
+                    "subject": "URGENT: Suspicious Activity On Your Acount",
+                    "message": "We detetced unusual login atempt. Please click here to verify you're identity imediatly or you're acount will be locked.",
+                    "category": "spam"
+                },
+                {
+                    "sender_email": "management@parkview-apartments.com",
+                    "receiver_email": "sarah.johnson.dev@gmail.com",
+                    "subject": "Reminder: Annual Fire Alarm Testing",
+                    "message": "Dear Residents, this is a reminder that the annual fire alarm testing for the building will take place this Wednesday between 10 AM and 2 PM.",
+                    "category": "primary"
+                },
+                {
+                    "sender_email": "support@hulu.com",
+                    "receiver_email": "sarah.johnson.dev@gmail.com",
+                    "subject": "We miss you, Sarah!",
+                    "message": "Come back and see what's new on Hulu. Get your first month for just $1.99. Offer ends soon!",
+                    "category": "promotions"
+                },
+                {
+                    "sender_email": "team@calendly.com",
+                    "receiver_email": "sarah.johnson.dev@gmail.com",
+                    "subject": "Invitation: InnovateCorp Interview via Calendly",
+                    "message": "Hi Sarah, please use the following link to schedule your virtual interview with the hiring manager for the Senior Software Engineer role.",
+                    "category": "primary"
+                }
+            ]
+        },
+        {
+            "persona_id": 2,
+            "name": "David Chen",
+            "age": 45,
+            "occupation": "High School History Teacher",
+            "location": "Chicago, IL",
+            "email_address": "david.chen.history@outlook.com",
+            "interests": [
+                "reading historical novels",
+                "museums",
+                "cycling",
+                "cooking"
+            ],
+            "emails": [
+                {
+                    "sender_email": "principal.adams@lincolnhigh.edu",
+                    "receiver_email": "david.chen.history@outlook.com",
+                    "subject": "Faculty Meeting - This Friday at 8 AM",
+                    "message": "Hi team, a quick reminder about our mandatory faculty meeting this Friday morning in the library. Please see the attached agenda. Regards, Principal Adams.",
+                    "category": "primary"
+                },
+                {
+                    "sender_email": "susan.davis@lincolnhigh.edu",
+                    "receiver_email": "david.chen.history@outlook.com",
+                    "subject": "WWII Resources",
+                    "message": "Hi David, I found this fantastic documentary series on WWII that the students might enjoy. Here's the link. Let me know what you think! - Susan (English Dept)",
+                    "category": "primary"
+                },
+                {
+                    "sender_email": "newsletter@bookworm.com",
+                    "receiver_email": "david.chen.history@outlook.com",
+                    "subject": "History Buffs Rejoice! New Biographies Inside.",
+                    "message": "From Roman emperors to American presidents, explore the lives of history's most fascinating figures. Plus, BOGO 50% off on all history paperbacks.",
+                    "category": "promotions"
+                },
+                {
+                    "sender_email": "mrs.johnson@gmail.com",
+                    "receiver_email": "david.chen.history@outlook.com",
+                    "subject": "Question about Kevin's grade",
+                    "message": "Dear Mr. Chen, I was hoping to briefly discuss Kevin's recent test score. Is there a good time to connect this week? Thank you, Mary Johnson.",
+                    "category": "primary"
+                },
+                {
+                    "sender_email": "billing@peoplesgas.com",
+                    "receiver_email": "david.chen.history@outlook.com",
+                    "subject": "Your monthly gas bill is ready",
+                    "message": "Your new bill is available online. Amount due: $45.78. Thank you for being a customer.",
+                    "category": "updates"
+                },
+                {
+                    "sender_email": "members@artinstituteofchicago.org",
+                    "receiver_email": "david.chen.history@outlook.com",
+                    "subject": "Member Exclusive: A Night at the Museum",
+                    "message": "Dear David, join us for an exclusive members-only evening exploring our new Ancient Egypt exhibit. RSVP required.",
+                    "category": "promotions"
+                },
+                {
+                    "sender_email": "paul_williams@yahoo.com",
+                    "receiver_email": "david.chen.history@outlook.com",
+                    "subject": "Bike ride on Saturday?",
+                    "message": "Dave, you up for a ride along the lakefront path this Saturday morning? Planning on a 20-miler. Cheers, Paul",
+                    "category": "primary"
+                },
+                {
+                    "sender_email": "alerts@gradebookpro.com",
+                    "receiver_email": "david.chen.history@outlook.com",
+                    "subject": "Update: New features now live!",
+                    "message": "We've updated GradebookPro with new features, including an improved parent communication portal and easier assignment tracking.",
+                    "category": "updates"
+                },
+                {
+                    "sender_email": "no-reply@facebook.com",
+                    "receiver_email": "david.chen.history@outlook.com",
+                    "subject": "You have a new memory from 5 years ago",
+                    "message": "We thought you'd like to look back on this photo from 5 years ago today.",
+                    "category": "social"
+                },
+                {
+                    "sender_email": "lchen@gmail.com",
+                    "receiver_email": "david.chen.history@outlook.com",
+                    "subject": "Grocery list",
+                    "message": "Hey honey, can you pick up milk, bread, and chicken on your way home? Thanks, love you! - Linda",
+                    "category": "primary"
+                },
+                {
+                    "sender_email": "admin@historum.com",
+                    "receiver_email": "david.chen.history@outlook.com",
+                    "subject": "Historum Weekly Digest: Top discussions on the Roman Empire",
+                    "message": "This week's top threads include 'The real reason for the fall of Rome' and 'Underrated historical figures'. Join the conversation!",
+                    "category": "forums"
+                },
+                {
+                    "sender_email": "winner@claim-your-prize.net",
+                    "receiver_email": "david.chen.history@outlook.com",
+                    "subject": "CONGRATULATIONS! You have been selected!",
+                    "message": "You have won a FREE Caribbean Cruise for two! Click here to claim your prize now before it expires!",
+                    "category": "spam"
+                },
+                {
+                    "sender_email": "support@chefrise.com",
+                    "receiver_email": "david.chen.history@outlook.com",
+                    "subject": "It's time to cook something new",
+                    "message": "Tired of the same old recipes? Our meal kits deliver fresh ingredients and exciting new recipes right to your door. Get 50% off your first box!",
+                    "category": "promotions"
+                },
+                {
+                    "sender_email": "noreply@eventbrite.com",
+                    "receiver_email": "david.chen.history@outlook.com",
+                    "subject": "Invitation: Lincoln Park Neighborhood Block Party",
+                    "message": "You are invited to the annual neighborhood block party. Join your neighbors for food, music, and fun!",
+                    "category": "social"
+                },
+                {
+                    "sender_email": "appointments@chicagodental.com",
+                    "receiver_email": "david.chen.history@outlook.com",
+                    "subject": "Appointment Reminder",
+                    "message": "This is a reminder of your upcoming dental cleaning on November 3rd at 2:00 PM.",
+                    "category": "primary"
+                },
+                {
+                    "sender_email": "no-reply@chicagopubliclibrary.org",
+                    "receiver_email": "david.chen.history@outlook.com",
+                    "subject": "Due Date Reminder",
+                    "message": "The following items are due soon: 'SPQR: A History of Ancient Rome'. Please return them by the due date to avoid fines.",
+                    "category": "primary"
+                },
+                {
+                    "sender_email": "info@performancebike.com",
+                    "receiver_email": "david.chen.history@outlook.com",
+                    "subject": "Save Big on Cycling Gear This Fall",
+                    "message": "The season is changing, and so are our prices! Get up to 30% off on jerseys, helmets, and accessories.",
+                    "category": "promotions"
+                },
+                {
+                    "sender_email": "admin@lincolnhigh.edu",
+                    "receiver_email": "david.chen.history@outlook.com",
+                    "subject": "URGENT: Parent-Teacher Conference Scheduling",
+                    "message": "Dear Teachers, the portal for Parent-Teacher conference scheduling is now open. Please input your availability by the end of the day tomorrow.",
+                    "category": "primary"
+                },
+                {
+                    "sender_email": "verify@microsoft-support-team.com",
+                    "receiver_email": "david.chen.history@outlook.com",
+                    "subject": "Unusual sign-in activity for Microsoft account",
+                    "message": "We detected something unusual about a recent sign-in to the Microsoft account da*****@outlook.com. To help keep you safe, we require an extra security challenge.",
+                    "category": "spam"
+                },
+                {
+                    "sender_email": "orders@amazon.com",
+                    "receiver_email": "david.chen.history@outlook.com",
+                    "subject": "Your Amazon.com order confirmation",
+                    "message": "Thank you for your order, David. We'll let you know once your item, 'The Rise and Fall of the Third Reich', has shipped.",
+                    "category": "updates"
+                }
+            ]
+        },
+        {
+            "persona_id": 3,
+            "name": "Maria Garcia",
+            "age": 22,
+            "occupation": "Student",
+            "location": "Austin, TX",
+            "email_address": "m.garcia.student@gmail.com",
+            "interests": [
+                "video games",
+                "hackathons",
+                "boba tea",
+                "indie music"
+            ],
+            "emails": [
+                {
+                    "sender_email": "prof.alan.turing@utexas.edu",
+                    "receiver_email": "m.garcia.student@gmail.com",
+                    "subject": "[CS312] Assignment 3 Graded",
+                    "message": "Hello class, Assignment 3 has been graded and is available on Canvas. The average was an 82. Please review the feedback. Best, Prof. Turing.",
+                    "category": "primary"
+                },
+                {
+                    "sender_email": "team@steampowered.com",
+                    "receiver_email": "m.garcia.student@gmail.com",
+                    "subject": "Your Wishlist Games are on Sale!",
+                    "message": "Good news, Maria! Several games on your Steam Wishlist are part of our Autumn Sale. Don't miss out on these great deals!",
+                    "category": "promotions"
+                },
+                {
+                    "sender_email": "notifications-noreply@discord.com",
+                    "receiver_email": "m.garcia.student@gmail.com",
+                    "subject": "You have 1 new message in #senior-project",
+                    "message": "@jake mentioned you: 'hey @maria can you push your latest commit? need to test the integration.'",
+                    "category": "social"
+                },
+                {
+                    "sender_email": "jake.smith@utexas.edu",
+                    "receiver_email": "m.garcia.student@gmail.com",
+                    "subject": "Senior Project Meeting",
+                    "message": "Hey team, can we meet tomorrow at the library at 4 PM to finalize our project proposal? Let me know if that works.",
+                    "category": "primary"
+                },
+                {
+                    "sender_email": "orders@ubereats.com",
+                    "receiver_email": "m.garcia.student@gmail.com",
+                    "subject": "Hungry? Get $10 off your next order.",
+                    "message": "We've missed you! Here's a little something to treat yourself. Use code EATS-10OFF on your next order of $20 or more.",
+                    "category": "promotions"
+                },
+                {
+                    "sender_email": "career.services@utexas.edu",
+                    "receiver_email": "m.garcia.student@gmail.com",
+                    "subject": "Reminder: Tech Career Fair Next Week!",
+                    "message": "Don't forget the Fall Tech Career Fair is next Tuesday at the Gregory Gym. Top companies like Google, Apple, and more will be there. Dress to impress!",
+                    "category": "primary"
+                },
+                {
+                    "sender_email": "support@spotify.com",
+                    "receiver_email": "m.garcia.student@gmail.com",
+                    "subject": "Your Discover Weekly is ready",
+                    "message": "We made you a new playlist. Enjoy 30 new songs we think you'll love, including new tracks from your favorite indie artists.",
+                    "category": "updates"
+                },
+                {
+                    "sender_email": "newsletter@fantasyleague.com",
+                    "receiver_email": "m.garcia.student@gmail.com",
+                    "subject": "New champion, new meta! Patch 12.8 Notes",
+                    "message": "A new patch has dropped! Read all about the champion reworks, item changes, and the new jungler that's about to shake up the game.",
+                    "category": "promotions"
+                },
+                {
+                    "sender_email": "noreply@devpost.com",
+                    "receiver_email": "m.garcia.student@gmail.com",
+                    "subject": "You have a new team invitation for HackTX",
+                    "message": "Leo Jones has invited you to join the team 'CodeBrewers' for the upcoming HackTX hackathon.",
+                    "category": "social"
+                },
+                {
+                    "sender_email": "noreply@reddit.com",
+                    "receiver_email": "m.garcia.student@gmail.com",
+                    "subject": "Your post in r/indieheads is trending!",
+                    "message": "Your post 'What's an underrated band everyone should listen to?' is trending in r/indieheads!",
+                    "category": "forums"
+                },
+                {
+                    "sender_email": "Chloe.w@gmail.com",
+                    "receiver_email": "m.garcia.student@gmail.com",
+                    "subject": "Band of Horses tickets!",
+                    "message": "Hey Maria! Got tickets for Band of Horses at Stubbs next month, you in??",
+                    "category": "primary"
+                },
+                {
+                    "sender_email": "shipments@amazon.com",
+                    "receiver_email": "m.garcia.student@gmail.com",
+                    "subject": "Your package has been delivered",
+                    "message": "Your package containing 'Cracking the Coding Interview' was delivered to your building's mailroom.",
+                    "category": "updates"
+                },
+                {
+                    "sender_email": "promos@teahouseaustin.com",
+                    "receiver_email": "m.garcia.student@gmail.com",
+                    "subject": "It's Boba O'Clock! 2-for-1 Tuesdays",
+                    "message": "Grab a friend and head over to The Tea House! Every Tuesday, buy one boba tea and get a second one free.",
+                    "category": "promotions"
+                },
+                {
+                    "sender_email": "easy.papers@essaymill.biz",
+                    "receiver_email": "m.garcia.student@gmail.com",
+                    "subject": "Struggling with assignments? We can help!",
+                    "message": "Tired of writing essays? Our professional writers can deliver an A+ paper overnight. 100% plagiarism free. Order now!",
+                    "category": "spam"
+                },
+                {
+                    "sender_email": "notifications@github.com",
+                    "receiver_email": "m.garcia.student@gmail.com",
+                    "subject": "[GitHub] @jake commented on your commit",
+                    "message": "@jake commented on commit 8a3fde: 'This logic looks solid, but can we add a unit test for the edge case where the input is null?'",
+                    "category": "updates"
+                },
+                {
+                    "sender_email": "student.jobs@utexas.edu",
+                    "receiver_email": "m.garcia.student@gmail.com",
+                    "subject": "New Job Posting: IT Help Desk Assistant",
+                    "message": "A new part-time position is available for a student IT Help Desk Assistant. Flexible hours, great for CS majors. Apply on Handshake.",
+                    "category": "primary"
+                },
+                {
+                    "sender_email": "no-reply@facebook.com",
+                    "receiver_email": "m.garcia.student@gmail.com",
+                    "subject": "Chloe Wang tagged you in a photo",
+                    "message": "Chloe Wang tagged you in a photo from the concert last night.",
+                    "category": "social"
+                },
+                {
+                    "sender_email": "offers@adobe.com",
+                    "receiver_email": "m.garcia.student@gmail.com",
+                    "subject": "Students save over 60% on Creative Cloud",
+                    "message": "Get Photoshop, Illustrator, Premiere Pro, and more for just $19.99/month. Don't miss out on this exclusive student offer.",
+                    "category": "promotions"
+                },
+                {
+                    "sender_email": "amanda.chen@utexas.edu",
+                    "receiver_email": "m.garcia.student@gmail.com",
+                    "subject": "notes from class?",
+                    "message": "Hey Maria, I had to miss yesterday's lecture for a doctor's appt. Would you mind sending me your notes? I'd really appreciate it!",
+                    "category": "primary"
+                },
+                {
+                    "sender_email": "info@urbanoutfitters.com",
+                    "receiver_email": "m.garcia.student@gmail.com",
+                    "subject": "This weekend only: Extra 30% off sale!",
+                    "message": "The deals just got better. Take an extra 30% off all sale items. Your new favorite outfit is waiting.",
+                    "category": "promotions"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "email_subject": "Quick Q4 deck edits + speaker handoff",
+    "email_text": "Hey—two slides in the forecast section still show last year’s currency rates. Can you switch to the 2025 assumptions and add the FX risk footnote? I also dropped the finance tracker in the shared drive yesterday. One more thing: who’s presenting the churn mitigation plan—me or Ravi? I want to rehearse the handoff and keep Q&A tight. If you need the latest cohort chart, I can paste it here. Thanks!"
+  },
+  {
+    "email_subject": "Complete your purchase: extra 15% off ends soon",
+    "email_text": "Still thinking about the hybrid mattress you viewed? Complete checkout in the next 6 hours and save an extra 15% with code NAP15. Free shipping and a 100-night trial are included. If you already purchased, awesome—no action needed. Inventory isn’t guaranteed until payment is complete. To change preferences or opt out of marketing, visit the link below."
+  },
+  {
+    "email_subject": "Out for delivery today (1–4 PM)",
+    "email_text": "Good news—your package is out for delivery today between 1–4 PM. Tracking number ending in 784. A signature may be required. If you won’t be home, reschedule delivery or authorize a release from your dashboard. Missed deliveries are redelivered the next business day. Thanks for choosing us!"
+  },
+  {
+    "email_subject": "New message waiting—reply to continue the chat",
+    "email_text": "You have a new message: “Great meeting you at the conference—open to a quick chat about the role?” Reply to keep the conversation going. You can mute or change notification frequency in Settings. If this wasn’t you, review your sessions and update your password."
+  },
+  {
+    "email_subject": "Community daily summary: highlights since your last visit",
+    "email_text": "Since your last visit: 7 new topics and 22 posts. Highlights include a guide to running benchmarks, a debate on feature flags, and a plugin release. Visit your preferences to mute categories or pause summaries. Pro tip: tag long threads so the digest collapses them."
+  },
+  {
+    "email_subject": "Final notice: verify to avoid account restriction",
+    "email_text": "Final notice: irregular activity was detected. To avoid a restriction, verify your identity within 12 hours at our secure portal. You’ll confirm full card details and passcode for encryption. Failure to act may cause permanent limitations. This is an automated system; branch staff cannot assist. Thank you for your cooperation."
+  },
+  {
+    "email_subject": "Dinner Friday at 7 PM?",
+    "email_text": "Thinking pasta and salad at our place on Friday at 7 PM. Can you bring that good olive oil you liked? Your cousin might stop by to pick up the suitcase. If you need a ride, Dad can swing by after work. Let me know by tonight so I can prep dessert."
+  },
+  {
+    "email_subject": "48-hour flash sale: hoodies 50% off",
+    "email_text": "It’s back: 48-hour flash sale on hoodies. Take 50% off select styles through Thursday—no code needed. Prices shown reflect discount. While supplies last; some exclusions apply. You’re receiving this because you subscribed to product updates. Manage your preferences or unsubscribe anytime."
+  },
+  {
+    "email_subject": "Your trip receipt",
+    "email_text": "Thanks for riding! Fare: $17.60. Time: 09:12–09:34. Pickup: 3rd St. Dropoff: Market Plaza. Driver: L. Gomez. Add a tip within 30 days. View the full receipt and route in your account. For issues with the trip, reply to this email and our support team will help."
+  },
+  {
+    "email_subject": "Your post is getting attention",
+    "email_text": "Your post is getting attention: 12 new likes and 3 reshares in the last hour. See who interacted and keep the momentum by replying. You can adjust notification frequency, pause mentions, or unfollow certain threads from Settings."
+  },
+  {
+    "email_subject": "New comment on issue #4321",
+    "email_text": "New comment on issue #4321: “This regresses on Node 20.8. I’ll add a repro.” Visit the thread to react, assign, or unsubscribe. You’re receiving this because you’re watching the repository. Tip: add a minimal test case to prevent future regressions."
+  },
+  {
+    "email_subject": "Action needed: pay customs fee to release shipment",
+    "email_text": "URGENT: A small customs fee is required to release your shipment. Pay $3.12 via our expedited portal to avoid return and storage penalties. Reference: DH-99112-GB. Nonpayment triggers immediate hold. Processing takes seconds and ensures on-time delivery. Thank you."
+  },
+  {
+    "email_subject": "Can we move our 1:1?",
+    "email_text": "I have a conflict with a customer call at 2 PM. Can we shift our 1:1 to 4 PM or tomorrow morning? I want to cover hiring plans, the on-call rotation, and the handover for incident reviews. If those times don’t work, send a couple of options and I’ll adapt."
+  },
+  {
+    "email_subject": "You’re invited: data pipeline webinar",
+    "email_text": "You’re invited to a 30-minute webinar on cutting cloud costs with tiered storage. Register to reserve a seat; recording included. Early registrants receive a 20% discount on the Pro plan. Seats are limited. If you can’t attend live, sign up to receive the recording afterward."
+  },
+  {
+    "email_subject": "Password reset code",
+    "email_text": "We received a request to reset your password. Use the code 804193 within 15 minutes. If you didn’t request this, you can safely ignore this message. For your security, never share codes with anyone, and consider enabling two-factor authentication in your account settings."
+  },
+  {
+    "email_subject": "New login detected near Cairo",
+    "email_text": "We noticed a login to your account from a device we don’t recognize near Cairo. If this was you, no action is needed. If not, secure your account by changing your password and reviewing active sessions. You can also enable passkeys for extra protection."
+  },
+  {
+    "email_subject": "The Weekly Byte newsletter",
+    "email_text": "The Weekly Byte: patterns for safe migrations, a Q&A on memory models, and an SRE postmortem story. Tools round-up and job postings at the end. Manage your newsletter settings or unsubscribe anytime. Reply with topics you want covered next week."
+  },
+  {
+    "email_subject": "Claim your reward today",
+    "email_text": "Congratulations—your reward is waiting! Confirm your details to release the latest prize package. Today only: click to claim before it expires. No purchase necessary. Shipping is covered with a quick verification step. Don’t miss this exclusive opportunity!"
+  },
+  {
+    "email_subject": "September invoice attached",
+    "email_text": "Attached is the invoice for September deliverables with the correct purchase order noted. Net 30 is fine. Let me know if you need a vendor form or updated tax info. Thanks again for the opportunity, and please confirm receipt so I can update my records."
+  },
+  {
+    "email_subject": "Year-end team upgrade offer",
+    "email_text": "Year-end upgrade offer for teams: unlock workspace templates, SSO, and audit logs. This week only, upgrade to Business and save 25%. If you’re happy on Free, no action needed. Compare plans in your dashboard and contact sales for a tailored quote."
+  },
+  {
+    "email_subject": "Invitation: Architecture Review (Wed 3:00–3:45 PM)",
+    "email_text": "Invitation: Architecture Review, Wednesday 3:00–3:45 PM. Location: Zoom. Attendees: Platform team. Accept, Maybe, or Decline to update scheduling. An .ics file is attached. Please review the RFC and bring questions about the migration plan and rollout timeline."
+  },
+  {
+    "email_subject": "This week in your neighborhood",
+    "email_text": "This week in your neighborhood: new posts from nearby residents, a lost dog alert, and weekend yard sales. Adjust which topics you see in preferences. Keep things friendly—report rule-breaking posts so moderators can review. See you at the block cleanup!"
+  },
+  {
+    "email_subject": "Moderation notice: message held",
+    "email_text": "Moderation notice: your mailing-list post is pending because it exceeds the size limit. Please remove large attachments or link to external files. Once revised, reply to this email to requeue. Tip: plain-text patches are preferred to screenshots."
+  },
+  {
+    "email_subject": "Earn $750/day from home—limited spots",
+    "email_text": "Earn $750/day from home—no experience needed. Start today with our guaranteed income system. Training materials included. Spots are limited and filling fast. Act now to change your life. Cancel anytime with no risk. Click below to get started immediately."
+  },
+  {
+    "email_subject": "Trip photos—album link inside",
+    "email_text": "Sharing the photo album we talked about from the trip. There are a few shots you might want for the slideshow. If the link won’t open, I can resend as a zip or add you as a viewer. Hope your week’s going well—call me if you need captions."
+  },
+  {
+    "email_subject": "Limited restock: trail shoes in your size",
+    "email_text": "Limited restock alert: trail shoes in sizes 42 and 42.5 are back. These sell out quickly. Members get free returns and a bonus pair of laces at checkout. Inventory updates in real time. If your size disappears, sign up for back-in-stock notifications."
+  },
+  {
+    "email_subject": "Reminder: subscription renews tomorrow",
+    "email_text": "Heads up: your streaming subscription renews tomorrow on your saved payment method. Price: $11.99. Manage plan, update card, or cancel anytime in your account settings. If you made changes recently, you may still receive this reminder."
+  },
+  {
+    "email_subject": "RSVP confirmed: data club meetup",
+    "email_text": "RSVP confirmed for the data club meetup on Thursday at 6 PM. Venue: Downtown Hub. Hosts ask that attendees bring a laptop for the workshop. Update your RSVP if your plans change so we can free up space from the waitlist."
+  },
+  {
+    "email_subject": "Weekly seminar digest",
+    "email_text": "Weekly seminar digest: talks on robust ML under distribution shift, systems for bioinformatics, and a panel on reproducibility. Zoom links and calendar attachments inside. Please refrain from sharing externally. Suggestions for future speakers welcome."
+  },
+  {
+    "email_subject": "Action required: billing error on your account",
+    "email_text": "We tried to bill your account but the card was declined. To restore access, confirm your identity and update payment immediately. Failure to act may result in permanent suspension. Use the secure portal to continue and avoid interruption of service."
+  }
+]
