@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
 import { useAuth } from "@clerk/nextjs";
+import { useEffect, useState } from "react";
 import { API_BASE } from "@/lib/utils";
 
 type ModelOption = {
@@ -188,7 +188,8 @@ export default function SettingsPage() {
             Model
             <span className="ml-2 text-xs text-muted-foreground">
               (Default:{" "}
-              {models.find((m) => m.is_default)?.display_name || "GPT OSS 120B"})
+              {models.find((m) => m.is_default)?.display_name || "GPT OSS 120B"}
+              )
             </span>
           </label>
           <select

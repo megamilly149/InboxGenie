@@ -1,15 +1,15 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
 import { useAuth } from "@clerk/nextjs";
+import { useCallback, useEffect, useMemo, useState } from "react";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import type { EmailCategory } from "@/lib/api";
 import {
+  type CategorizationEvalSample,
   fetchCategorizationQuestions,
   submitCategorizationAnswer,
-  type CategorizationEvalSample,
 } from "@/lib/evals";
 
 const CATEGORY_LABELS: Record<EmailCategory, string> = {
@@ -44,7 +44,8 @@ export default function CategorizationEvalPage() {
         setQueue((prev) => [...prev, ...data.samples]);
       }
     } catch (err) {
-      const message = err instanceof Error ? err.message : "Unable to load questions";
+      const message =
+        err instanceof Error ? err.message : "Unable to load questions";
       setError(message);
     } finally {
       setLoadingBatch(false);
@@ -62,14 +63,19 @@ export default function CategorizationEvalPage() {
       setError(null);
       try {
         const token = await getToken();
-        await submitCategorizationAnswer(token, currentSample.sample_id, category);
+        await submitCategorizationAnswer(
+          token,
+          currentSample.sample_id,
+          category,
+        );
         setCompleted((prev) => prev + 1);
         setQueue((prev) => prev.slice(1));
         if (queue.length <= 1) {
           void loadBatch();
         }
       } catch (err) {
-        const message = err instanceof Error ? err.message : "Failed to save answer";
+        const message =
+          err instanceof Error ? err.message : "Failed to save answer";
         setError(message);
       } finally {
         setLoadingAnswer(false);
@@ -113,10 +119,15 @@ export default function CategorizationEvalPage() {
         <div className="space-y-5 rounded-xl border bg-card p-6 shadow-sm">
           <div className="space-y-1">
             {currentSample.email_subject && (
-              <h2 className="text-lg font-semibold">{currentSample.email_subject}</h2>
+              <h2 className="text-lg font-semibold">
+                {currentSample.email_subject}
+              </h2>
             )}
             <p className="text-sm text-muted-foreground">
-              Prompt: <span className="font-medium">{currentSample.prompt_version}</span>
+              Prompt:{" "}
+              <span className="font-medium">
+                {currentSample.prompt_version}
+              </span>
             </p>
           </div>
 
@@ -147,7 +158,11 @@ export default function CategorizationEvalPage() {
           </div>
 
           <div className="flex justify-end">
-            <Button variant="ghost" onClick={handleSkip} disabled={loadingAnswer}>
+            <Button
+              variant="ghost"
+              onClick={handleSkip}
+              disabled={loadingAnswer}
+            >
               Skip
             </Button>
           </div>
@@ -155,12 +170,15 @@ export default function CategorizationEvalPage() {
       ) : (
         <div className="rounded-xl border bg-muted/30 p-8 text-center">
           {loadingBatch ? (
-            <p className="text-sm text-muted-foreground">Loading more emails…</p>
+            <p className="text-sm text-muted-foreground">
+              Loading more emails…
+            </p>
           ) : (
             <div className="space-y-2">
               <p className="text-base font-medium">All caught up!</p>
               <p className="text-sm text-muted-foreground">
-                You&apos;ve completed the available evaluation emails. Thank you!
+                You&apos;ve completed the available evaluation emails. Thank
+                you!
               </p>
               <Button onClick={() => void loadBatch()} variant="outline">
                 Refresh
