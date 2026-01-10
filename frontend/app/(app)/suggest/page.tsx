@@ -9,58 +9,7 @@ import { Markdown } from "@/components/ui/markdown";
 import { Progress } from "@/components/ui/progress";
 import { Select } from "@/components/ui/select";
 import { api } from "@/lib/api";
-
-const DEFAULT_EMAIL = "meaganprice@student.fullsail.edu";
-
-const personas = [
-  {
-    email: "sarah.johnson.dev@gmail.com",
-    name: "Sarah Johnson",
-    role: "Software Engineer",
-    questions: [
-      "What did Alex ask about Project Apollo?",
-      "Which pull request was recently merged?",
-      "Do I have any interview invitations?",
-      "What did my mom say about dinner?",
-      "Any hiking plans this weekend?",
-    ],
-  },
-  {
-    email: "david.chen.history@outlook.com",
-    name: "David Chen",
-    role: "History Teacher",
-    questions: [
-      "When is the faculty meeting?",
-      "What did Susan send about WWII resources?",
-      "Any parent questions about grades?",
-      "What books did I borrow from the library?",
-      "What's my gas bill amount?",
-    ],
-  },
-  {
-    email: "m.garcia.student@gmail.com",
-    name: "Maria Garcia",
-    role: "CS Student",
-    questions: [
-      "What was my grade on Assignment 3?",
-      "When is the senior project meeting?",
-      "What companies are at the career fair?",
-      "Did Jake comment on my code?",
-      "Any hackathon invitations?",
-    ],
-  },
-  {
-    email: DEFAULT_EMAIL,
-    name: "Meagan Price",
-    role: "Default Persona",
-    questions: [
-      "What emails do I have?",
-      "Any important updates?",
-      "Show me recent messages",
-      "What needs my attention?",
-    ],
-  },
-];
+import { DEFAULT_EMAIL, personas } from "@/lib/personas";
 
 export default function SuggestPage() {
   const [email, setEmail] = useState(DEFAULT_EMAIL);
